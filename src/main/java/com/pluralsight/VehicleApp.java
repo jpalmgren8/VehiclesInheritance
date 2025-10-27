@@ -5,7 +5,7 @@ public class VehicleApp {
 
         // Making new instance of a car called sedan
 
-        Car sedan = new Car();
+        Car sedan = new Car("Red", 4, 10, 15, "Automatic", 2, true, true);
 
         sedan.setColor("Black");
         sedan.setNumberOfPassengers(5);
@@ -24,7 +24,7 @@ public class VehicleApp {
 
         // New instance of moped called speed demon
 
-        Moped speedDemon = new Moped();
+        Moped speedDemon = new Moped("Orange", 1, 1, 1, "Automatic", 1, false, true);
 
         speedDemon.setColor("Yellow");
         speedDemon.setNumberOfPassengers(2);
@@ -38,8 +38,10 @@ public class VehicleApp {
         System.out.println("Number of passengers: " + speedDemon.numberOfPassengers);
         System.out.println("Cargo Capacity: " + speedDemon.cargoCapacity);
         System.out.println("Fuel Capacity: " + speedDemon.fuelCapacity);
+        System.out.println("Number of headlights: " + speedDemon.numberOfHeadlights);
         System.out.println("Interior: " + speedDemon.hasInterior);
         System.out.println("Transmission: " + speedDemon.transmissionType);
+        System.out.println("Special license: " + speedDemon.isSpecialLicense());
 
     }
 }

@@ -9,6 +9,16 @@ public class Vehicle {
     protected int numberOfHeadlights;
     protected boolean hasInterior;
 
+    public Vehicle(String color, int numberOfPassengers, int cargoCapacity, int fuelCapacity, String transmissionType, int numberOfHeadlights, boolean hasInterior) {
+        this.color = color;
+        this.numberOfPassengers = numberOfPassengers;
+        this.cargoCapacity = cargoCapacity;
+        this.fuelCapacity = fuelCapacity;
+        this.transmissionType = transmissionType;
+        this.numberOfHeadlights = numberOfHeadlights;
+        this.hasInterior = hasInterior;
+    }
+
     public String getColor() {
         return color;
     }
